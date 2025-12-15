@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>YouTube Clone - Dark Mode</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0f0f0f;
+    color: #ffffff;
+}
+.header {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #181818;
+    border-bottom: 1px solid #303030;
+}
+
+.logo {
+    font-size: 35px;
+    font-weight: bold;
+    color: red;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.search-box {
+    margin-left: 40px;
+    flex: 1;
+}
+
+.search-box input {
+    width: 60%;
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: 1px solid #303030;
+    outline: none;
+    background-color: #121212;
+    color: white;
+}
+
+.container {
+    display: flex;
+}
+
+.sidebar {
+    width: 200px;
+    background-color: #181818;
+    padding: 15px;
+    border-right: 1px solid #303030;
+    height: 100vh;
+}
+
+.sidebar p {
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 6px;
+    color: #e0e0e0;
+}
+
+.sidebar p:hover {
+    background-color: #303030;
+}
+
+.videos {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 100%;
+}
+
+.video-card {
+    background-color: #181818;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.6);
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.video-card:hover {
+    transform: scale(1.04);
+}
+
+.thumbnail-box {
+    position: relative;
+}
+
+.thumbnail {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.time {
+    position: absolute;
+    bottom: 6px;
+    right: 6px;
+    background-color: rgba(0,0,0,0.9);
+    color: white;
+    font-size: 12px;
+    padding: 3px 6px;
+    border-radius: 4px;
+}
+
+.info {
+    padding: 10px;
+}
+
+.title {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #ffffff;
+}
+
+.channel {
+    font-size: 13px;
+    color: #aaaaaa;
+}
+
+.meta {
+    font-size: 12px;
+    color: #888888;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <div class="logo">YouTube</div>
+    <div class="search-box">
+        <input type="text" placeholder="Search">
+    </div>
+</div>
+<div class="container">
+
+<div class="sidebar">
+    <p>🏠 Home</p>
+    <p>🎬 Shorts</p>
+    <p>📺 Subscriptions</p>
+    <p>📚 Library</p>
+</div>
+
+<div class="videos">
+
+<div class="video-card">
+    <div class="thumbnail-box">
+        <img class="thumbnail" src="https://orangeable.com/media/meta/html-basics.jpg">
+        <div class="time">10:25</div>
+    </div>
+    <div class="info">
+        <div class="title">Learn HTML Basics in 10 Minutes</div>
+        <div class="channel">CodeSpark</div>
+        <div class="meta">120K views • 1 year ago</div>
+    </div>
+</div>
+<div class="video-card">
+    <div class="thumbnail-box">
+        <img class="thumbnail" src="https://i.ytimg.com/vi/4GaHn08BXQw/maxresdefault.jpg">
+        <div class="time">15:40</div>
+    </div>
+    <div class="info">
+        <div class="title">CSS Flexbox Explained Simply</div>
+        <div class="channel">DesignHub</div>
+        <div class="meta">98K views • 8 months ago</div>
+    </div>
+</div>
+
+<div class="video-card">
+    <div class="thumbnail-box">
+        <img class="thumbnail" src="https://img-c.udemycdn.com/course/750x422/1576854_9aeb_2.jpg">
+        <div class="time">22:10</div>
+    </div>
+    <div class="info">
+        <div class="title">C++ Programming for Beginners</div>
+        <div class="channel">TechMentor</div>
+        <div class="meta">210K views • 1 year ago</div>
+    </div>
+</div>
+
+<div class="video-card">
+    <div class="thumbnail-box">
+        <img class="thumbnail" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3zG0c4Lrvha03U8fPG8DnX2GcWcuGIM1p1w&s">
+        <div class="time">18:55</div>
+    </div>
+    <div class="info">
+        <div class="title">Data Structures Made Easy</div>
+        <div class="channel">AlgoMasters</div>
+        <div class="meta">175K views • 9 months ago</div>
+    </div>
+</div>
+
+<div class="video-card">
+    <div class="thumbnail-box">
+        <img class="thumbnail" src="https://media.licdn.com/dms/image/v2/D4D12AQFhjGmHExbRcA/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1689686143635?e=2147483647&v=beta&t=viaWaYg-7k_zrWayJaoykQV6mli6c7TA1730IQpCSAQ">
+        <div class="time">12:45</div>
+    </div>
+    <div class="info">
+        <div class="title">Web Development Roadmap 2025</div>
+        <div class="channel">FutureWeb</div>
+        <div class="meta">300K views • 6 months ago</div>
+    </div>
+</div>
+
+<div class="video-card">
+    <div class="thumbnail-box">
+        <img class="thumbnail" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWT3TgLGMeoJTvdtRAorUkJR1DDJX_el3Yfg&s">
+        <div class="time">14:30</div>
+    </div>
+    <div class="info">
+        <div class="title">Engineering Maths – Quick Revision</div>
+        <div class="channel">MathSimplified</div>
+        <div class="meta">89K views • 1 year ago</div>
+    </div>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
